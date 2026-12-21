@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Page Title & SEO Metadata -->
+    <title>Santhosh — Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio website for Santhosh, an Electronics and Communication Engineering student interested in Software Development, Python, Computer Vision (CartonTrack), and PCB Design."
+    />
+    <meta property="og:title" content="Santhosh — Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal portfolio website for Santhosh, an Electronics and Communication Engineering student interested in Software Development, Python, Computer Vision (CartonTrack), and PCB Design."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Free Google Fonts: Outfit (headings) & Plus Jakarta Sans (body text) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Link to our stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="top">
+    <!-- Subtle background ambient glow (pure CSS, zero clutter) -->
+    <div class="ambient-glow ambient-glow-blue" aria-hidden="true"></div>
+    <div class="ambient-glow ambient-glow-purple" aria-hidden="true"></div>
+
+    <!-- ===================================================
+         1. NAVIGATION BAR
+         Three clean zones: Brand wordmark, nav links, CTA
+    ==================================================== -->
+    <header class="site-header" id="header">
+      <div class="container header-inner">
+        <!-- Zone 1: Single-line Brand Wordmark -->
+        <a href="#top" class="brand-logo">Santhosh</a>
+
+        <!-- Zone 2: Primary Navigation Links -->
+        <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <!-- Zone 3: Single Primary Action & Mobile Toggle -->
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary btn-sm header-cta">Get in Touch</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="main-nav"
+          >
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===================================================
+           2. HERO SECTION
+           Split-screen introduction with visual showcase
+      ==================================================== -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <!-- Left Column: Introduction & Actions -->
+            <div class="hero-content">
+              <p class="eyebrow">Electronics &amp; Communication Engineering Student</p>
+              <h1 class="hero-title">
+                Hi, I’m <span class="gradient-text">Santhosh</span>.<br />
+                Connecting software with electronics.
+              </h1>
+              <p class="hero-lead">
+                I am an engineering student exploring Software Development and Electronics
+                Engineering through Python programming, computer vision projects like
+                CartonTrack, and PCB design fundamentals.
+              </p>
+
+              <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+              </div>
+            </div>
+
+            <!-- Right Column: Hardware & Engineering Visual -->
+            <div class="hero-media">
+              <div class="media-frame hero-image-frame">
+                <img
+                  src="images/hero-pcb.jpg"
+                  alt="Dark navy printed circuit board illuminated with subtle blue and violet lighting"
+                  class="media-img"
+                  referrerpolicy="no-referrer"
+                />
+                <!-- Fallback shown automatically if no local image file is added -->
+                <div class="media-fallback" aria-hidden="true">
+                  <svg
+                    width="48"
+                    height="48"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <rect x="7" y="7" width="10" height="10" rx="2"></rect>
+                    <path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"></path>
+                  </svg>
+                  <span>Electronics &amp; Software Engineering</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-width quiet summary strip below the hero split -->
+          <div class="hero-summary-strip" aria-label="Core profile highlights">
+            <div class="summary-item">
+              <span class="summary-label">Career Interests</span>
+              <span class="summary-value">Software Development &amp; Electronics</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Technical Focus</span>
+              <span class="summary-value">Python Programming &amp; PCB Design</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Featured Project</span>
+              <span class="summary-value">CartonTrack (YOLO Vision)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================
+           3. ABOUT ME SECTION
+      ==================================================== -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <!-- Left Visual -->
+            <div class="about-media reveal">
+              <div class="media-frame about-image-frame">
+                <img
+                  src="images/pcb-layout.jpg"
+                  alt="Overhead view of a dark blue PCB prototype with microcontroller and tweezers"
+                  class="media-img"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="media-fallback" aria-hidden="true">
+                  <svg
+                    width="44"
+                    height="44"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                    <path d="M2 17l10 5 10-5"></path>
+                    <path d="M2 12l10 5 10-5"></path>
+                  </svg>
+                  <span>PCB Design &amp; Prototyping</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Narrative -->
+            <div class="about-content reveal">
+              <p class="section-kicker">About Me</p>
+              <h2 class="section-title">Learning across code and circuit boards.</h2>
+              <p class="section-text">
+                I am currently pursuing my studies in Electronics and Communication
+                Engineering. My curiosity sits at the boundary where clean software meets
+                practical electronic hardware—understanding both how programs solve problems
+                and how physical circuits bring systems to life.
+              </p>
+              <p class="section-text">
+                Through academic work like my vision-based carton counting project
+                (CartonTrack) and hands-on exposure from a PCB Design Internship, I am
+                building foundational skills step by step toward a career in software
+                development and electronics engineering.
+              </p>
+
+              <!-- Clean unboxed focus rows -->
+              <div class="focus-list">
+                <div class="focus-row">
+                  <h3 class="focus-heading">Software &amp; Vision</h3>
+                  <p class="focus-desc">
+                    Writing Python code and exploring computer vision workflows using YOLO
+                    for automated object detection and counting.
+                  </p>
+                </div>
+                <div class="focus-row">
+                  <h3 class="focus-heading">Hardware &amp; PCB Design</h3>
+                  <p class="focus-desc">
+                    Understanding schematic reading, component placement, routing logic,
+                    and PCB layout workflows from my internship exposure.
+                  </p>
+                </div>
+                <div class="focus-row">
+                  <h3 class="focus-heading">Web Fundamentals</h3>
+                  <p class="focus-desc">
+                    Starting my frontend journey by building clean, responsive websites
+                    using core HTML, CSS, and vanilla JavaScript.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================
+           4. SKILLS SECTION
+           Interactive filter tabs + honest skill cards
+           (No invented proficiency bars or fake percentages)
+      ==================================================== -->
+      ```html
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <div class="section-header reveal">
+      <div>
+        <p class="section-kicker">Skills &amp; Interests</p>
+        <h2 class="section-title">Areas I am studying and building with.</h2>
+      </div>
+
+      <!-- Interactive Filter Buttons -->
+      <div class="filter-bar" role="group" aria-label="Filter skills by category">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="software">Software</button>
+        <button type="button" class="filter-btn" data-filter="electronics">Electronics</button>
+        <button type="button" class="filter-btn" data-filter="web">Web</button>
+      </div>
+    </div>
+
+    <div class="skills-grid" id="skills-grid">
+
+      <!-- Skill 1: Python -->
+      <article class="card skill-card reveal" data-category="software">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+        </div>
+        <p class="meta-line">Software · Programming</p>
+        <h3 class="card-title">Python Programming</h3>
+        <p class="card-text">
+          Building programming fundamentals, logical thinking and problem-solving
+          skills using Python for software development and automation.
+        </p>
+      </article>
+
+      <!-- Skill 2: Computer Vision / YOLO -->
+      <article class="card skill-card reveal" data-category="software">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"></path>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+        </div>
+        <p class="meta-line">Software · Project Focus</p>
+        <h3 class="card-title">Computer Vision &amp; YOLO</h3>
+        <p class="card-text">
+          Exploring YOLO-based object detection and carton counting using
+          Python and Google Colab through my CartonTrack project.
+        </p>
+      </article>
+
+      <!-- Skill 3: PCB Design -->
+      <article class="card skill-card reveal" data-category="electronics">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+            <rect x="9" y="9" width="6" height="6"></rect>
+            <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+          </svg>
+        </div>
+        <p class="meta-line">Electronics · Internship Experience</p>
+        <h3 class="card-title">PCB Design using KiCad</h3>
+        <p class="card-text">
+          Practical exposure to schematic creation, component footprints,
+          PCB layout, component placement, routing and design-rule checking.
+        </p>
+      </article>
+
+      <!-- Skill 4: Digital Electronics -->
+      <article class="card skill-card reveal" data-category="electronics">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+          </svg>
+        </div>
+        <p class="meta-line">Electronics · Core Knowledge</p>
+        <h3 class="card-title">Digital Electronics</h3>
+        <p class="card-text">
+          Studying digital logic gates, Boolean algebra, combinational
+          circuits, sequential circuits, flip-flops and digital systems.
+        </p>
+      </article>
+
+      <!-- Skill 5: Verilog HDL -->
+      <article class="card skill-card reveal" data-category="electronics">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+            <path d="M8 8h8M8 12h8M8 16h5"></path>
+          </svg>
+        </div>
+        <p class="meta-line">Electronics · Hardware Description Language</p>
+        <h3 class="card-title">Verilog HDL</h3>
+        <p class="card-text">
+          Learning hardware description language fundamentals and practicing
+          digital circuit design and simulation.
+        </p>
+      </article>
+
+      <!-- Skill 6: Web Development -->
+      <article class="card skill-card reveal" data-category="web">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <line x1="3" y1="9" x2="21" y2="9"></line>
+            <line x1="9" y1="20" x2="9" y2="9"></line>
+          </svg>
+        </div>
+        <p class="meta-line">Web · Frontend Foundations</p>
+        <h3 class="card-title">HTML, CSS &amp; JavaScript</h3>
+        <p class="card-text">
+          Learning webpage structure, responsive styling and interactive
+          website development using frontend technologies.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+```
+
+      <!-- ===================================================
+           5. PROJECTS SECTION
+           Main project spotlight + honest companion work
+      ==================================================== -->
+      ```html
+<section class="section" id="projects">
+  <div class="container">
+
+    <div class="section-header-stack reveal">
+      <p class="section-kicker">Selected Projects</p>
+      <h2 class="section-title">Featured work &amp; engineering explorations.</h2>
+    </div>
+
+    <!-- Main Flagship Project Card -->
+    <article class="featured-project card reveal">
+
+      <div class="featured-project-media">
+        <img
+          src="images/cartontrack.jpg"
+          alt="Cardboard cartons stacked inside a warehouse"
+          class="media-img"
+          referrerpolicy="no-referrer"
+        />
+
+        <div class="media-fallback" aria-hidden="true">
+          <svg
+            width="48"
+            height="48"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+          >
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+          </svg>
+          <span>CartonTrack · Computer Vision</span>
+        </div>
+      </div>
+
+      <div class="featured-project-body">
+
+        <p class="meta-line">
+          Final Year Project · Python · YOLO · Computer Vision
+        </p>
+
+        <h3 class="project-title">
+          CartonTrack — Vision-Based Automated Carton Counting During Manual Handling Using YOLO
+        </h3>
+
+        <p class="card-text">
+          CartonTrack is a computer vision-based project designed to
+          automate cardboard carton counting during manual handling
+          operations. It uses YOLO-based object detection to identify
+          cartons and aims to reduce errors associated with manual
+          counting in warehouse and logistics environments.
+        </p>
+
+        <p class="card-text">
+          The project explores multi-camera carton tracking, inward
+          and outward movement recording, and intelligent counting
+          when cartons partially overlap or become occluded.
+        </p>
+
+        <div class="card-actions">
+          <button
+            type="button"
+            class="btn btn-primary btn-sm open-modal-btn"
+            data-project="cartontrack"
+          >
+            View Project Details
+          </button>
+
+          <a href="#contact" class="text-link">
+            Ask about this project
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- Companion Project Cards -->
+    <div class="projects-subgrid">
+
+      <!-- PCB Design -->
+      <article class="card project-card reveal">
+
+        <p class="meta-line">
+          Hardware · PCB Design · KiCad
+        </p>
+
+        <h3 class="card-title">
+          PCB Design &amp; Layout Practice
+        </h3>
+
+        <p class="card-text">
+          Practical PCB design experience gained during my internship
+          at Svasti Vector Solutions Pvt. Ltd. involving schematic
+          creation, component footprint assignment, PCB layout,
+          component placement, routing and design verification.
+        </p>
+
+        <div class="card-actions">
+          <button
+            type="button"
+            class="btn btn-secondary btn-sm open-modal-btn"
+            data-project="pcb"
+          >
+            View Details
+          </button>
+        </div>
+
+      </article>
+
+      <!-- Personal Portfolio -->
+      <article class="card project-card reveal">
+
+        <p class="meta-line">
+          Web Development · HTML · CSS · JavaScript
+        </p>
+
+        <h3 class="card-title">
+          Personal Portfolio Website
+        </h3>
+
+        <p class="card-text">
+          A personal responsive portfolio website developed using
+          HTML, CSS and vanilla JavaScript to showcase my technical
+          skills, internship experience, education and engineering
+          projects through an interactive interface.
+        </p>
+
+        <div class="card-actions">
+          <button
+            type="button"
+            class="btn btn-secondary btn-sm open-modal-btn"
+            data-project="portfolio"
+          >
+            View Details
+          </button>
+        </div>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+```
+
+      <!-- ===================================================
+          ```html
+<!-- ====================================================
+     6. INTERNSHIP & EDUCATION SECTION
+==================================================== -->
+
+<section class="section section-alt" id="experience">
+  <div class="container">
+
+    <div class="section-header-stack reveal">
+      <p class="section-kicker">Background</p>
+      <h2 class="section-title">Internship &amp; education.</h2>
+    </div>
+
+    <div class="experience-grid">
+
+      <!-- Internship Card -->
+      <article class="card experience-card reveal">
+
+        <p class="meta-line">Internship · PCB Design</p>
+
+        <h3 class="card-title">PCB Design Internship</h3>
+
+        <p class="meta-sub">
+          Svasti Vector Solutions Pvt. Ltd.
+        </p>
+
+        <p class="card-text">
+          Completed practical training in Printed Circuit Board (PCB)
+          design, gaining hands-on exposure to circuit design,
+          schematic creation, component footprints and PCB layout
+          workflows using KiCad.
+        </p>
+
+        <ul class="clean-list">
+          <li>Schematic creation and circuit design</li>
+          <li>Component footprint creation and assignment</li>
+          <li>PCB component placement and trace routing using KiCad</li>
+          <li>Electrical Rule Check (ERC) and Design Rule Check (DRC)</li>
+          <li>Gerber file generation and soldering practice</li>
+        </ul>
+
+      </article>
+
+      <!-- Education Card -->
+      <article class="card experience-card reveal">
+
+        <p class="meta-line">Education · Undergraduate</p>
+
+        <h3 class="card-title">
+          Electronics and Communication Engineering
+        </h3>
+
+        <p class="meta-sub">
+          Add your college name here
+        </p>
+
+        <p class="card-text">
+          Final-year undergraduate student in Electronics and
+          Communication Engineering, developing knowledge in
+          electronics, digital systems, programming and practical
+          engineering applications.
+        </p>
+
+        <ul class="clean-list">
+          <li>Fundamentals of analog and digital electronics</li>
+          <li>Knowledge of communication systems and electronic devices</li>
+          <li>PCB design and layout using KiCad</li>
+          <li>Programming and computer vision project development</li>
+          <li>Final-year project: Vision-Based Automated Carton Counting During Manual Handling Using YOLO</li>
+        </ul>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+```
+      <!-- ===================================================
+           7. CONTACT SECTION
+           Update the email and social URLs with your own
+      ==================================================== -->
+      ```html
+<section class="section" id="contact">
+  <div class="container">
+
+    <div class="contact-grid">
+
+      <!-- Left Column: Contact Information -->
+      <div class="contact-info reveal">
+
+        <p class="section-kicker">Get In Touch</p>
+
+        <h2 class="section-title">Let's connect.</h2>
+
+        <p class="section-text">
+          I am actively looking for opportunities to begin my
+          professional career. I am interested in software
+          development, Python programming, computer vision,
+          PCB design and electronics engineering.
+
+          Feel free to contact me for job opportunities,
+          collaborations or professional discussions.
+        </p>
+
+        <div class="contact-links">
+
+          <!-- Email -->
+          <div class="contact-row">
+            <div class="contact-row-text">
+              <span class="contact-label">Email</span>
+              <a
+                href="mailto:santhosh.mahalingam05@gmail.com"
+                class="contact-value"
+                id="email-text"
+              >
+                santhosh.mahalingam05@gmail.com
+              </a>
+            </div>
+
+            <button
+              type="button"
+              class="btn btn-secondary btn-sm"
+              id="copy-email-btn"
+            >
+              Copy
+            </button>
+          </div>
+
+          <!-- LinkedIn -->
+          <div class="contact-row">
+            <div class="contact-row-text">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value muted">
+                Add your LinkedIn profile URL
+              </span>
+            </div>
+          </div>
+
+          <!-- GitHub -->
+          <div class="contact-row">
+            <div class="contact-row-text">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value muted">
+                Add your GitHub profile URL
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right Column: Contact Form -->
+      <div class="card contact-form-card reveal">
+
+        <form id="contact-form" novalidate>
+
+          <div class="form-group">
+            <label for="name">Your Name</label>
+
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              autocomplete="name"
+              required
+            />
+
+            <span
+              class="field-error"
+              id="name-error"
+              role="alert"
+            ></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            />
+
+            <span
+              class="field-error"
+              id="email-error"
+              role="alert"
+            ></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message</label>
+
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Write your message here..."
+              required
+            ></textarea>
+
+            <span
+              class="field-error"
+              id="message-error"
+              role="alert"
+            ></span>
+          </div>
+
+          <button
+            type="submit"
+            class="btn btn-primary btn-full"
+          >
+            Send Message
+          </button>
+
+          <p class="form-note">
+            Contact form demonstration. Email delivery
+            integration will be added separately.
+          </p>
+
+          <div
+            class="form-status"
+            id="form-status"
+            role="status"
+            aria-live="polite"
+          ></div>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+</main>
+```
+
+    <!-- ===================================================
+         8. FOOTER
+    ==================================================== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> Santhosh. Built with HTML, CSS &amp;
+          vanilla JavaScript.
+        </p>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#top">Back to top</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===================================================
+         9. PROJECT DETAILS MODAL (Hidden until clicked)
+    ==================================================== -->
+    <div
+      class="modal-backdrop"
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-panel">
+        <button
+          type="button"
+          class="modal-close"
+          id="modal-close"
+          aria-label="Close project details"
+        >
+          &times;
+        </button>
+
+        <p class="meta-line" id="modal-meta"></p>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-description" id="modal-description"></p>
+
+        <div class="modal-section">
+          <h4 class="modal-subheading">Key Focus Areas</h4>
+          <ul class="clean-list" id="modal-highlights"></ul>
+        </div>
+
+        <div class="modal-footer">
+          <a href="#contact" class="btn btn-primary btn-sm" id="modal-contact-btn"
+            >Discuss This Work</a
+          >
+          <button type="button" class="btn btn-secondary btn-sm" id="modal-dismiss-btn">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Link to our vanilla JavaScript file (loads cleanly after HTML) -->
+    <script src="script.js" defer></script>
+  </body>
+</html>
